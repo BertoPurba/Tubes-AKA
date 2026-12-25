@@ -4,7 +4,7 @@
 
 Program terminal (`main.py`) berbasis Python untuk mencari data penerbangan menggunakan *composite key* (`tanggal + nomor penerbangan`) sekaligus membandingkan *running time* dan jumlah langkah algoritma **Binary Search Iteratif** vs **Rekursif**.
 
-## Kelompok (DS-49-01)
+## Kelompok
 * Alfredo Lionel Novarianto (`103052530003`)
 * Berto Jdoyvan Purba (`103052500089`)
 
