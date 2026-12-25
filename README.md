@@ -37,7 +37,7 @@ Jalankan program dari folder yang berisi `main.py` dan file CSV:
 ```bash
 python main.py
 ```
-*(Di Windows, gunakan `py main.py` jika perintah `python` tidak terbaca.)*
+
 
 Saat pertama dijalankan, kamu bisa mengisi batas baris `flights.csv` untuk pengujian cepat (misalnya `50000` atau `1050000`), atau tekan **Enter** untuk memuat seluruh dataset.
 
